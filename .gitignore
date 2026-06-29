@@ -1,0 +1,21 @@
+# Dependencias
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build de producción
+dist/
+build/
+
+# Variables de entorno y claves API
+.env
+.env.local
+.env.production
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
