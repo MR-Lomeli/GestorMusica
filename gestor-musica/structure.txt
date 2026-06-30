@@ -1,0 +1,14 @@
+C:\Users\manch\Desktop\GestorMusica\gestor-musica
+├── index.html
+├── package-lock.json
+├── package.json
+├── postcss.config.js
+├── public
+├── README.md
+├── src
+├── tailwind.config.js
+└── vite.config.js
+
+directory: 2 file: 7
+
+ignored: directory (1)
